@@ -1,0 +1,14 @@
+{
+  "versionCode": 4,
+  "versionName": "1.3.0",
+  "minSdk": 26,
+  "file": "youtube-nt-1.3.0.apk",
+  "size": 3462545,
+  "sha256": "ef41193518a520842ae8dcfbc95c856d3f13c162462e6e179b53fdd5db15ee68",
+  "notes": [
+    "Tự báo khi có bản mới, bấm một nút là cập nhật",
+    "Cửa sổ nổi: rời app video vẫn chạy ở góc màn hình",
+    "Xem phụ đề, có cả phụ đề tự động",
+    "Tải cả danh sách phát trong một lần bấm"
+  ]
+}
