@@ -1,13 +1,11 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5.0",
+  "versionCode": 7,
+  "versionName": "1.5.1",
   "minSdk": 26,
-  "file": "youtube-nt-1.5.0.apk",
-  "size": 3462541,
-  "sha256": "806d873a66cd611f42124ffe63d7e31faca80cda5a25f62bc82c96bb4aeee28c",
+  "file": "youtube-nt-1.5.1.apk",
+  "size": 3462609,
+  "sha256": "dda6f60e239579df3fef43c724ab876485a0e2dc3bc998bd02b0830d8d2423d9",
   "notes": [
-    "Xem dọc: vuốt video xuống để thu nhỏ",
-    "Toàn màn hình: vuốt lên xuống nửa trái chỉnh âm lượng, nửa phải chỉnh độ sáng",
-    "Toàn màn hình: vuốt ngang để tua"
+    "Biểu tượng app mới"
   ]
 }
