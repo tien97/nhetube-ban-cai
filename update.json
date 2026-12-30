@@ -1,14 +1,13 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4.0",
+  "versionCode": 6,
+  "versionName": "1.5.0",
   "minSdk": 26,
-  "file": "youtube-nt-1.4.0.apk",
-  "size": 3462545,
-  "sha256": "897fd81fef53f605d2f39a526a5f312021513b3fd2f31100de17adf895e2fe23",
+  "file": "youtube-nt-1.5.0.apk",
+  "size": 3462541,
+  "sha256": "806d873a66cd611f42124ffe63d7e31faca80cda5a25f62bc82c96bb4aeee28c",
   "notes": [
-    "Lặp lại video: bấm nút Lặp lại dưới video",
-    "Khóa màn hình khi đang xem, chạm nhầm không sao",
-    "Vuốt xuống không còn bị thoát khỏi video",
-    "Bản mới được tải sẵn, bấm Cài ngay là cài luôn"
+    "Xem dọc: vuốt video xuống để thu nhỏ",
+    "Toàn màn hình: vuốt lên xuống nửa trái chỉnh âm lượng, nửa phải chỉnh độ sáng",
+    "Toàn màn hình: vuốt ngang để tua"
   ]
 }
